@@ -162,6 +162,7 @@ p { margin-block: .7rem 0; }
 }
 
 .card > a { display: inline-block; margin-top: .75rem; }
+.card > h3 { margin-top: 1rem; }
 .small { font-size: .875rem; }
 .entries > h2 { margin-bottom: .65rem; }
 .entries > article + article { margin-top: .75rem; }
